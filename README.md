@@ -7,7 +7,7 @@ Estudiante del Grado Superior en **Desarrollo de Aplicaciones Multiplataforma (D
 ### 🛠️ Tecnologías y Entornos
 
 * **Lenguajes:** Java, SQL (MySQL, PostgreSQL, SQLite), HTML5/CSS3, JavaScript
-* **Sistemas & Administración:** Linux (MX Linux, Arch-based), Bash, SSH, Btrfs, redes
+* **Sistemas & Administración: Linux (MX Linux, Arch-based), Administración de Sistemas Microsoft / Windows, SSH, Redes
 * **Herramientas & IDEs:** Git, GitHub, VS Code, Eclipse
 * **Enfoque actual:** Programación Orientada a Objetos, estructuras de datos y preparación para FP Dual / 2º curso de DAM
 
